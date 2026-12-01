@@ -1,10 +1,10 @@
 <div align="center">
   
-  <!-- Header Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=150&section=header&text=Zouhir%20Jabah&fontSize=50&fontAlignY=35&animation=twinkling" alt="Header" />
+  <!-- Header Wave (Red) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=E63946&height=150&section=header&text=Zouhir%20Jabah&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" alt="Header" />
 
-  <!-- Typing Animation -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Zouhir+Jabah;Full+Stack+Developer;PHP+%7C+Laravel+%7C+Python;Data+Science+%7C+Machine+Learning;Building+something+new%2C+every+day." alt="Typing SVG" />
+  <!-- Typing Animation (Red Text) -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E63946&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Zouhir+Jabah;Full+Stack+Developer;PHP+%7C+Laravel+%7C+Python;Data+Science+%7C+Machine+Learning;Building+something+new%2C+every+day." alt="Typing SVG" />
   
   <br/>
   
@@ -13,9 +13,9 @@
   
   <br/>
 
-  <!-- Call to Action -->
+  <!-- Call to Action (Red Button) -->
   <a href="https://github.com/ZouhirJabah?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
+    <img src="https://img.shields.io/badge/🚀_Explore_My_Projects-E63946?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" />
   </a>
 
 </div>
@@ -54,12 +54,13 @@ I am currently looking for professional opportunities, freelance projects, and t
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZouhirJabah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZouhirJabah&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+  <!-- Changed theme to 'radical' which highlights reds and pinks -->
+  <img src="https://github-readme-stats.vercel.app/api?username=ZouhirJabah&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZouhirJabah&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZouhirJabah&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZouhirJabah&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -71,7 +72,7 @@ I am currently looking for professional opportunities, freelance projects, and t
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://jabahzouhir.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-E63946?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:jabahzouhir2000@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
@@ -80,5 +81,6 @@ I am currently looking for professional opportunities, freelance projects, and t
 
 <div align="center">
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=ZouhirJabah&label=Profile%20views&color=00FF00&style=flat" alt="Profile views" />
+  <!-- Profile views (Red) -->
+  <img src="https://komarev.com/ghpvc/?username=ZouhirJabah&label=Profile%20views&color=E63946&style=flat" alt="Profile views" />
 </div>

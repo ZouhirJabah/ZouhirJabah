@@ -1,6 +1,9 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Zouhir+Jabah;D%C3%A9veloppeur+Full+Stack;PHP+%7C+Laravel+%7C+Python;Data+Science+%7C+Machine+Learning;Welcome+to+my+GitHub!" alt="Typing SVG" />
 </div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ZouhirJabah&label=Profile%20views&color=00FF00&style=flat" alt="Profile views" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to%20Work-✅-brightgreen?style=for-the-badge" alt="Open to work" />
@@ -78,8 +81,4 @@ Je suis à la recherche d’opportunités professionnelles, de projets freelance
   <a href="https://jabahzouhir.vercel.app/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ZouhirJabah&label=Profile%20views&color=00FF00&style=flat" alt="Profile views" />
 </p>

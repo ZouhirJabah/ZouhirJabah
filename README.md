@@ -67,11 +67,6 @@ I am currently looking for professional opportunities, freelance projects, and t
         <p><b>Odoo 20</b></p>
         <p><i>Building Custom Modules</i></p>
       </td>
-      <td align="center" width="33%">
-        <h3>🤝 Open To</h3>
-        <p><b>Freelance & Jobs</b></p>
-        <p><i>Collaborations & Projects</i></p>
-      </td>
     </tr>
   </table>
 </div>

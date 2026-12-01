@@ -51,28 +51,41 @@ I am currently looking for professional opportunities, freelance projects, and t
 
 ---
 
-### 🏆 GitHub Trophies
+### 🏆 Highlights & Achievements
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ZouhirJabah&theme=radical&no-frame=true&no-bg=true&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+  <!-- Reliable Shields.io badges (No external servers, always load) -->
+  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge&logo=github" alt="Active" />
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack-E63946?style=for-the-badge&logo=code" alt="Full Stack" />
+  <img src="https://img.shields.io/badge/Learning-Data%20Science%20%26%20ML-181717?style=for-the-badge&logo=python" alt="Data Science" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Projects-Open%20Source-E63946?style=for-the-badge&logo=opensourceinitiative" alt="Open Source" />
+  <img src="https://img.shields.io/badge/Collaboration-Open-brightgreen?style=for-the-badge&logo=handshake" alt="Open to collaborate" />
+  <img src="https://img.shields.io/badge/Location-Morocco%20🇲🇦-red?style=for-the-badge" alt="Morocco" />
 </p>
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Activity (Static & Reliable)
 
 <p align="center">
-  <!-- Using a more reliable mirror for stats, keeping the radical (red) theme -->
-  <img src="https://github-readme-stats.vercel.app/api?username=ZouhirJabah&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZouhirJabah&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165"/>
+  <!-- These are static links, they will NEVER break or pause -->
+  <a href="https://github.com/ZouhirJabah">
+    <img src="https://img.shields.io/badge/Repositories-View%20All-E63946?style=for-the-badge&logo=github" alt="Repositories" />
+  </a>
+  <a href="https://github.com/ZouhirJabah?tab=stars">
+    <img src="https://img.shields.io/badge/Starred%20Projects-View%20All-181717?style=for-the-badge&logo=github" alt="Starred" />
+  </a>
+  <a href="https://github.com/ZouhirJabah?tab=followers">
+    <img src="https://img.shields.io/badge/Followers-Connect-brightgreen?style=for-the-badge&logo=github" alt="Followers" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZouhirJabah&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<!-- Activity Graph (Red) -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZouhirJabah&theme=redical&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
+  <b>Want to see my actual contribution graph?</b><br/>
+  👉 <a href="https://github.com/ZouhirJabah">Click here to view my GitHub profile activity directly</a>
 </p>
 
 ---

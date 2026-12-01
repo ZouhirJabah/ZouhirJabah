@@ -1,6 +1,4 @@
-<h1 align="center">
-  👋 Salut, je suis <strong>Zouhir Jabah</strong>
-</h1>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Zouhir+Jabah;D%C3%A9veloppeur+Full+Stack;PHP+%7C+Laravel+%7C+Python;Data+Science+%7C+Machine+Learning;Welcome+to+my+GitHub!" alt="Typing SVG" />
 </div>

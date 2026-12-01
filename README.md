@@ -64,8 +64,6 @@ I am currently looking for professional opportunities, freelance projects, and t
 
 ### 🐍 Contribution Graph
 <div align="center">
-  <!-- This is the famous snake animation eating your GitHub contributions -->
-  <!-- It loads from the output branch created by the GitHub Action above -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/snake.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/snake.svg">

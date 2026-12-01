@@ -50,7 +50,33 @@ I am currently looking for professional opportunities, freelance projects, and t
 </p>
 
 ---
+---
 
+### 🎯 My Current Focus
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <h3>🚀 Building</h3>
+        <p><b>Full Stack Apps</b></p>
+        <p><i>Using PHP & Laravel</i></p>
+      </td>
+      <td align="center" width="33%">
+        <h3>📚 Learning</h3>
+        <p><b>Data Science & ML</b></p>
+        <p><i>With Python & TensorFlow</i></p>
+      </td>
+      <td align="center" width="33%">
+        <h3>🤝 Open To</h3>
+        <p><b>Freelance & Jobs</b></p>
+        <p><i>Collaborations & Projects</i></p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
 ### 🐍 Contribution Graph
 <div align="center">
   <picture>

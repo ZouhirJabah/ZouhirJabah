@@ -1,7 +1,10 @@
 <h1 align="center">
   👋 Salut, je suis <strong>Zouhir Jabah</strong>
 </h1>
-![Typing Animation](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
+https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+a+Developer;I+love+coding;Welcome+to+my+GitHub!" alt="Typing SVG" />
+</div>
 <h3 align="center">
   Développeur Full Stack • PHP • Laravel  • Python • Data Science • Machine Learning
 </h3>

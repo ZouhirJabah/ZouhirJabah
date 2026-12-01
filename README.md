@@ -1,9 +1,6 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Zouhir+Jabah;D%C3%A9veloppeur+Full+Stack;PHP+%7C+Laravel+%7C+Python;Data+Science+%7C+Machine+Learning;Welcome+to+my+GitHub!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Zouhir+Jabah;Full+Stack+Developer;PHP+%7C+Laravel+%7C+Python;Data+Science+%7C+Machine+Learning;Welcome+to+my+GitHub!" alt="Typing SVG" />
 </div>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ZouhirJabah&label=Profile%20views&color=00FF00&style=flat" alt="Profile views" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to%20Work-✅-brightgreen?style=for-the-badge" alt="Open to work" />
@@ -24,24 +21,24 @@
 
 ---
 
-## 🧑‍💻 À propos de moi
+## 🧑‍💻 About Me
 
-Je suis **Zouhir Jabah**, développeur Full Stack passionné par la création d’applications web modernes, performantes et utiles.
+I am **Zouhir Jabah**, a Full Stack Developer passionate about building modern, high-performing, and useful web applications.
 
-Je développe des solutions avec **PHP, Laravel et Python**, tout en m’intéressant à la **Data Science** et au **Machine Learning** pour créer des fonctionnalités intelligentes et automatisées.
+I develop solutions using **PHP, Laravel, and Python**, while exploring **Data Science** and **Machine Learning** to create intelligent and automated features.
 
-Je suis à la recherche d’opportunités professionnelles, de projets freelance et de collaborations techniques afin de continuer à progresser et de contribuer à des produits numériques de qualité.
+I am looking for professional opportunities, freelance projects, and technical collaborations to keep growing and contribute to high-quality digital products.
 
-- 💼 Développeur Full Stack
-- 🎯 Technologies principales : PHP, Laravel, Python, MySQL
-- 🤖 Domaines d’intérêt : Data Science, Machine Learning, automatisation
-- 📫 Email : **jabahzouhir2000@gmail.com**
+- 💼 Full Stack Developer
+- 🎯 Core Technologies: PHP, Laravel, Python, MySQL
+- 🤖 Areas of Interest: Data Science, Machine Learning, Automation
+- 📫 Email: **jabahzouhir2000@gmail.com**
 
 ---
 
-## 🛠️ Stack technique
+## 🛠️ Tech Stack
 
-### Développement Web
+### Web Development
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,bootstrap,mysql,git,github,vscode" alt="Web Development Skills" />
@@ -56,20 +53,33 @@ Je suis à la recherche d’opportunités professionnelles, de projets freelance
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 </p>
 
-### Compétences principales
+### Core Skills
 
-- Développement d’applications web Full Stack
-- Création et consommation d’API REST
-- Développement backend avec PHP, Laravel
-- Conception et gestion de bases de données MySQL
-- Analyse, nettoyage et visualisation de données avec Python
-- Création de modèles de Machine Learning
-- Automatisation de tâches avec Python
-- Utilisation de Git et GitHub pour la gestion de versions
+- Full Stack web application development
+- Creation and consumption of REST APIs
+- Backend development with PHP, Laravel
+- MySQL database design and management
+- Data analysis, cleaning, and visualization with Python
+- Building Machine Learning models
+- Task automation with Python
+- Version control using Git and GitHub
 
 ---
 
-## 📫 Me contacter
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ZouhirJabah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZouhirJabah&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZouhirJabah&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 📫 Contact Me
 
 <p align="left">
   <a href="https://linkedin.com/in/zouhir-jabah" target="_blank" rel="noopener noreferrer">
@@ -81,4 +91,8 @@ Je suis à la recherche d’opportunités professionnelles, de projets freelance
   <a href="https://jabahzouhir.vercel.app/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ZouhirJabah&label=Profile%20views&color=00FF00&style=flat" alt="Profile views" />
 </p>

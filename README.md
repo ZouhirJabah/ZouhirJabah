@@ -1,7 +1,7 @@
 <h1 align="center">
   👋 Salut, je suis <strong>Zouhir Jabah</strong>
 </h1>
-
+![Typing Animation](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 <h3 align="center">
   Développeur Full Stack • PHP • Laravel  • Python • Data Science • Machine Learning
 </h3>

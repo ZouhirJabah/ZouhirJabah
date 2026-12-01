@@ -50,43 +50,28 @@ I am currently looking for professional opportunities, freelance projects, and t
 </p>
 
 ---
-
-### 🏆 Highlights & Achievements
-
-<p align="center">
-  <!-- Reliable Shields.io badges (No external servers, always load) -->
-  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge&logo=github" alt="Active" />
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack-E63946?style=for-the-badge&logo=code" alt="Full Stack" />
-  <img src="https://img.shields.io/badge/Learning-Data%20Science%20%26%20ML-181717?style=for-the-badge&logo=python" alt="Data Science" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Projects-Open%20Source-E63946?style=for-the-badge&logo=opensourceinitiative" alt="Open Source" />
-  <img src="https://img.shields.io/badge/Collaboration-Open-brightgreen?style=for-the-badge&logo=handshake" alt="Open to collaborate" />
-  <img src="https://img.shields.io/badge/Location-Morocco%20🇲🇦-red?style=for-the-badge" alt="Morocco" />
-</p>
+### ⚡ Tech Orbit
+<div align="center">
+  <!-- Cool rotating tech stack animation -->
+  <img src="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/main/tech-orbit.svg" alt="Tech Orbit" width="400" onerror="this.style.display='none'"/>
+  <!-- If the orbit image doesn't load, fall back to skillicons -->
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=php,laravel,python,tensorflow,mysql,git,github" alt="Tech Stack" />
+  </p>
+</div>
 
 ---
 
-### 📊 GitHub Activity (Static & Reliable)
-
-<p align="center">
-  <!-- These are static links, they will NEVER break or pause -->
-  <a href="https://github.com/ZouhirJabah">
-    <img src="https://img.shields.io/badge/Repositories-View%20All-E63946?style=for-the-badge&logo=github" alt="Repositories" />
-  </a>
-  <a href="https://github.com/ZouhirJabah?tab=stars">
-    <img src="https://img.shields.io/badge/Starred%20Projects-View%20All-181717?style=for-the-badge&logo=github" alt="Starred" />
-  </a>
-  <a href="https://github.com/ZouhirJabah?tab=followers">
-    <img src="https://img.shields.io/badge/Followers-Connect-brightgreen?style=for-the-badge&logo=github" alt="Followers" />
-  </a>
-</p>
-
-<p align="center">
-  <b>Want to see my actual contribution graph?</b><br/>
-  👉 <a href="https://github.com/ZouhirJabah">Click here to view my GitHub profile activity directly</a>
-</p>
+### 🐍 Contribution Graph
+<div align="center">
+  <!-- This is the famous snake animation eating your GitHub contributions -->
+  <!-- It loads from the output branch created by the GitHub Action above -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/snake.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/snake.svg">
+    <img alt="github-snake" src="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/snake.svg" />
+  </picture>
+</div>
 
 ---
 

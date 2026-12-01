@@ -50,17 +50,6 @@ I am currently looking for professional opportunities, freelance projects, and t
 </p>
 
 ---
-### ⚡ Tech Orbit
-<div align="center">
-  <!-- Cool rotating tech stack animation -->
-  <img src="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/main/tech-orbit.svg" alt="Tech Orbit" width="400" onerror="this.style.display='none'"/>
-  <!-- If the orbit image doesn't load, fall back to skillicons -->
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=php,laravel,python,tensorflow,mysql,git,github" alt="Tech Stack" />
-  </p>
-</div>
-
----
 
 ### 🐍 Contribution Graph
 <div align="center">

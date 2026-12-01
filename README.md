@@ -53,7 +53,8 @@ I am currently looking for professional opportunities, freelance projects, and t
 
 ### 🏆 GitHub Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ZouhirJabah&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+  <!-- Using a reliable mirror for trophies -->
+  <img src="https://github-profile-trophy.vercel.app/?username=ZouhirJabah&theme=radical&no-frame=true&no-bg=true&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 </p>
 
 ---

@@ -64,8 +64,8 @@ I am currently looking for professional opportunities, freelance projects, and t
       </td>
       <td align="center" width="33%">
         <h3>📚 Learning</h3>
-        <p><b>Data Science & ML</b></p>
-        <p><i>With Python & TensorFlow</i></p>
+        <p><b>Odoo 20</b></p>
+        <p><i>Building Custom Modules</i></p>
       </td>
       <td align="center" width="33%">
         <h3>🤝 Open To</h3>

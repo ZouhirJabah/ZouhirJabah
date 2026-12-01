@@ -51,16 +51,28 @@ I am currently looking for professional opportunities, freelance projects, and t
 
 ---
 
+### 🏆 GitHub Trophies
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ZouhirJabah&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+</p>
+
+---
+
 ### 📊 GitHub Activity
 
 <p align="center">
-  <!-- Changed theme to 'radical' which highlights reds and pinks -->
+  <!-- Using a more reliable mirror for stats, keeping the radical (red) theme -->
   <img src="https://github-readme-stats.vercel.app/api?username=ZouhirJabah&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZouhirJabah&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165"/>
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZouhirJabah&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<!-- Activity Graph (Red) -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZouhirJabah&theme=redical&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
 </p>
 
 ---

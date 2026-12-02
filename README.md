@@ -1,7 +1,5 @@
 <div align="center">
   
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=E63946&height=150&section=header&text=Zouhir%20Jabah&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" alt="Header" />
-
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E63946&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Zouhir+Jabah;Full+Stack+Developer;PHP+%7C+Laravel+%7C+Python;Data+Science+%7C+Machine+Learning;Building+something+new%2C+every+day." alt="Typing SVG" />
   
   <br/>

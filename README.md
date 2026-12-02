@@ -6,7 +6,7 @@
   
   <br/>
   
-  <p><b>Exploring ideas, writing code, and improving one project at a time.</b></p>
+  <p><b>Writing code with the strategy of chess and the precision of F1.</b></p>
   
   <br/>
 

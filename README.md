@@ -24,7 +24,7 @@ I am currently looking for professional opportunities, freelance projects, and t
 
 - 💼 **Role:** Full Stack Developer
 - 🎯 **Core Tech:** PHP, Laravel, Python, MySQL
-- 🤖 **Interests:** Data Science, Machine Learning, Automation
+- 🤖 **Interests:** Data Science, Machine Learning
 - 📫 **Email:** [jabahzouhir2000@gmail.com](mailto:jabahzouhir2000@gmail.com)
 
 ---

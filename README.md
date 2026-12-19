@@ -1,10 +1,14 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=E63946&height=190&section=header&text=Zouhir%20Jabah&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Laravel%20%C2%B7%20React%20%C2%B7%20Python&descSize=18&descAlignY=60" alt="Zouhir Jabah banner" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E63946&center=true&vCenter=true&width=640&lines=Hello%2C+I%27m+Zouhir+Jabah;Full+Stack+Developer;Laravel+%7C+React+%7C+Python;ERP+%26+ITSM%3A+Odoo+20+%7C+GLPI;Data+Science+%7C+Machine+Learning;Building+something+new%2C+every+day" alt="Typing SVG" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=E63946&center=true&vCenter=true&width=640&lines=Building+reliable+web+systems+with+Laravel;Back-end+%C2%B7+REST+APIs+%C2%B7+React+front-ends;ERP+%26+ITSM%3A+Odoo+20+%C2%B7+GLPI;Data+Science+%26+Machine+Learning+with+Python;Building+something+new%2C+every+day" alt="Typing animation" />
+  <br/>
 
-  <p><i>Writing code with the strategy of chess and the precision of F1.</i></p>
+  <p><b>Writing code with the strategy of chess and the precision of F1.</b></p>
+
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXYwNXkyZzh5azVyOHVqcmcwZXlyZ3NoM2Y5bXJndDAwemY5YnJ2OSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/uzOSCSVYB4Vz2oO77M/giphy.gif" alt="Formula 1 Car GIF" width="300" />
+
+  <br/><br/>
 
   <a href="https://jabahzouhir.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-E63946?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -118,25 +122,6 @@ Through four internships and a field-data role in public institutions, I've work
 
 <br/>
 
-## 💼 Experience
-
-| Period | Role | Organization | Highlights |
-|---|---|---|---|
-| **Oct – Dec 2026** | Web Development & IT Systems Intern | **AREP** – Draâ-Tafilalet Region | Built a Helpdesk ticketing app (PHP, Laravel, MySQL) with roles and statuses · Managed IT assets and incidents with **GLPI** · Configured and adapted modules on **Odoo 20** |
-| **Sep 2022 – Jan 2023** | Web Development Intern (PHP, MySQL) | **ORMVAT** | Built a fleet management app: CRUD, admin dashboard, assignment tracking |
-| **Oct 2021 – Jan 2022** | Web Development Intern (PHP, MySQL) | **Court of Appeal** | Built a law-firm management app: employees, case files, billing |
-| **May – Jun 2021** | Software & Database Intern (SQL Server) | **ABHGZR** | Designed the relational schema and built a stock, staff, and payment management app |
-| **Oct 2023 – Apr 2024** | Survey Enumerator & Cartographer | **HCP** (High Commission for Planning) | Collected demographic and socio-economic data via official digital forms · Validated data consistency before integration into the central system |
-
-<br/>
-
-## 🎓 Education
-
-- **Bachelor's in Intelligent Systems Engineering** – Sup MTI, Meknès *(2024 – 2025)*
-- **Specialized Technician in Software Development** – ISTA Mohammed El Fassi, Errachidia *(2018 – 2021)*
-
-<br/>
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -151,11 +136,7 @@ Through four internships and a field-data role in public institutions, I've work
 ## 🐍 Contribution Graph
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/github-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/github-snake.svg" />
-  </picture>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ZouhirJabah/ZouhirJabah/output/snake.svg" />
 </div>
 
 <br/>

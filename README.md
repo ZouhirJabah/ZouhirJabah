@@ -30,18 +30,24 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer** with a degree in **Intelligent Systems Engineering** (Sup MTI), focused on building **reliable, secure, and scalable information systems**.
+I build **reliable, secure web systems**, from the database model to the user interface.
 
-Through four internships and a field-data role in public institutions, I've worked across the full application lifecycle: **UML/MERISE modeling → PHP/Laravel & Python back-ends → REST APIs → React front-ends → MySQL / SQL Server**. I also administer **ERP and ITSM** platforms (**Odoo 20**, **GLPI**), and I'm exploring **Machine Learning** to add intelligent features to the systems I build.
+Full Stack Developer with a degree in **Intelligent Systems Engineering**, five hands-on experiences in public institutions, and a toolbox that covers **Laravel, React, Python, REST APIs, Odoo 20, and GLPI**. I'm also growing into **Machine Learning** to make the systems I build smarter.
 
 | | |
 |---|---|
 | 📍 **Based in** | Errachidia, Morocco |
-| 💼 **Role** | Full Stack Developer |
 | 🎯 **Core stack** | PHP · Laravel · React · Python · MySQL |
-| 🧩 **Also** | Odoo 20 · GLPI · UML / MERISE |
 | 🗣️ **Languages** | Arabic (native) · French (good) · English (intermediate) |
 | 📫 **Contact** | [jabahzouhir2000@gmail.com](mailto:jabahzouhir2000@gmail.com) |
+
+<br/>
+
+## ✨ What I Bring
+
+- 🧱 **End-to-end delivery:** UML/MERISE modeling, back-end, API, front-end, and database in one pipeline.
+- 🏛️ **Public-sector experience:** applications used by real institutions, built with rigor around data quality and reliability.
+- 🔧 **Business tooling:** I configure and adapt ERP and ITSM platforms, not only write code.
 
 <br/>
 
@@ -105,30 +111,17 @@ Through four internships and a field-data role in public institutions, I've work
 
 ## 📌 Featured Projects
 
-<!-- TODO: replace each REPO_NAME with the real repository name. Pin these 4 repos on your profile. -->
-
 | Project | What it does | Stack |
 |---|---|---|
-| 🎫 [**Helpdesk & Ticket Tracking**](https://github.com/ZouhirJabah/REPO_NAME) | IT incident management with MVC architecture, authentication, role-based access, priorities, and full ticket lifecycle tracking. Built during my internship at AREP. | `Laravel` `MySQL` `MVC` |
-| 🚗 [**Fleet Management System**](https://github.com/ZouhirJabah/REPO_NAME) | Admin dashboard to manage vehicles, assignments, and interventions, backed by optimized SQL queries. Built at ORMVAT. | `PHP` `MySQL` |
-| ⚖️ [**Legal Practice & Billing**](https://github.com/ZouhirJabah/REPO_NAME) | Centralizes employees, legal case files, and invoicing with a relational data model and automated billing. Built at the Court of Appeal. | `PHP` `MySQL` |
-| 🌐 [**Personal Portfolio**](https://jabahzouhir.vercel.app/) | A structured showcase of my technical work, deployed on Vercel. | `React.js` `Vercel` |
+| 🎫 **Helpdesk & Ticket Tracking** | IT incident management with role-based access, priorities, and full ticket lifecycle tracking, built during my internship at AREP. | `Laravel` `MySQL` `MVC` |
+| 🚗 **Fleet Management System** | Admin dashboard to manage vehicles, assignments, and interventions, backed by optimized SQL queries. Built at ORMVAT. | `PHP` `MySQL` |
+| ⚖️ **Legal Practice & Billing** | Centralizes employees, case files, and invoicing with a relational data model and automated billing. Built at the Court of Appeal. | `PHP` `MySQL` |
+| 🌐 **Personal Portfolio** | A structured showcase of my technical work, deployed on Vercel. [Visit it →](https://jabahzouhir.vercel.app/) | `React.js` `Vercel` |
 
 <div align="center">
   <a href="https://github.com/ZouhirJabah?tab=repositories">
-    <img src="https://img.shields.io/badge/🚀_See_all_repositories-E63946?style=for-the-badge&logo=github&logoColor=white" alt="See all repositories" />
+    <img src="https://img.shields.io/badge/🚀_Explore_my_repositories-E63946?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
   </a>
-</div>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ZouhirJabah&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E63946&icon_color=E63946&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZouhirJabah&layout=compact&hide_border=true&bg_color=0D1117&title_color=E63946&text_color=C9D1D9" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=ZouhirJabah&hide_border=true&background=0D1117&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
 </div>
 
 <br/>
@@ -143,7 +136,7 @@ Through four internships and a field-data role in public institutions, I've work
 
 ## 🤝 Let's Work Together
 
-I'm looking for a **full-time role, freelance projects, or technical collaborations** where I can build dependable web systems and grow alongside a strong team.
+I'm looking for a **full-time role, freelance projects, or technical collaborations** where I can build dependable systems and grow with a strong team. If you have a project in mind, let's talk.
 
 <div align="center">
   <a href="mailto:jabahzouhir2000@gmail.com">
